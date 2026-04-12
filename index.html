@@ -1,0 +1,1950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arka AI Documentation — Everything you need to know about using Arka AI by Vyoma Group.">
+  <title>Documentation — Arka AI by Vyoma Group</title>
+  <link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+
+<div class="ad-root">
+
+  <!-- ═══════════════════════════════
+       NAV
+  ════════════════════════════════ -->
+  <nav class="ad-nav">
+    <a href="/" class="ad-nav-logo">
+      <span class="ad-logo-dot"></span>
+      Vyoma Group
+    </a>
+    <span class="ad-version">v0.3.0 Beta</span>
+    <div class="ad-nav-links">
+      <a href="/products/">Products</a>
+      <a href="/about/">Company</a>
+      <a href="/docs/" class="ad-active">Docs</a>
+      <a href="/blog/">Blog</a>
+      <a href="/status/">Status</a>
+      <a href="https://arka.vyomagroup.online" class="ad-nav-cta">Try Arka AI →</a>
+    </div>
+  </nav>
+
+  <div class="ad-layout">
+
+    <!-- ═══════════════════════════════
+         SIDEBAR
+    ════════════════════════════════ -->
+    <aside class="ad-sidebar">
+
+      <div class="ad-sidebar-search">
+        <input type="text" placeholder="Search docs...">
+      </div>
+
+      <!-- Getting Started -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Getting Started</div>
+        <a href="#intro"      class="ad-sidebar-link ad-active">Introduction</a>
+        <a href="#what-is"    class="ad-sidebar-link">What is Arka AI</a>
+        <a href="#quickstart" class="ad-sidebar-link">Quick Start Guide</a>
+        <a href="#account"    class="ad-sidebar-link">Creating Your Account</a>
+        <a href="#interface"  class="ad-sidebar-link">Understanding the Interface</a>
+      </div>
+
+      <!-- Using Arka AI -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Using Arka AI</div>
+        <a href="#chatting"  class="ad-sidebar-link">Chatting with Arka</a>
+        <a href="#history"   class="ad-sidebar-link">Chat History</a>
+        <a href="#shortcuts" class="ad-sidebar-link">Keyboard Shortcuts</a>
+      </div>
+
+      <!-- Image Analysis -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Image Analysis</div>
+        <a href="#image-overview" class="ad-sidebar-link">Overview</a>
+        <a href="#uploading"      class="ad-sidebar-link">Uploading Images</a>
+        <a href="#image-tips"     class="ad-sidebar-link">Tips for Best Results</a>
+      </div>
+
+      <!-- File Analysis -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">File Analysis</div>
+        <a href="#file-overview" class="ad-sidebar-link">Overview</a>
+        <a href="#file-types"    class="ad-sidebar-link">Supported File Types</a>
+      </div>
+
+      <!-- Deep Reasoning -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Deep Reasoning</div>
+        <a href="#reasoning"          class="ad-sidebar-link">What is Deep Reasoning?</a>
+        <a href="#enable-reasoning"   class="ad-sidebar-link">How to Enable</a>
+        <a href="#reasoning-responses"class="ad-sidebar-link">Understanding Responses</a>
+      </div>
+
+      <!-- Adaptive Personality -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Adaptive Personality</div>
+        <a href="#adaptive" class="ad-sidebar-link">How Arka Adapts</a>
+      </div>
+
+      <!-- Memory System -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Memory System</div>
+        <a href="#memory"        class="ad-sidebar-link">Memory Overview</a>
+        <a href="#enable-memory" class="ad-sidebar-link">Enabling Memory</a>
+        <a href="#import-memory" class="ad-sidebar-link">Importing from Other AIs</a>
+      </div>
+
+      <!-- Settings & Account -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Settings &amp; Account</div>
+        <a href="#settings"        class="ad-sidebar-link">General Settings</a>
+        <a href="#account-overview"class="ad-sidebar-link">Account Overview</a>
+        <a href="#usage-stats"     class="ad-sidebar-link">Usage Statistics</a>
+        <a href="#danger"          class="ad-sidebar-link">Danger Zone</a>
+      </div>
+
+      <!-- Plans & Billing -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Plans &amp; Billing</div>
+        <a href="#free-plan"  class="ad-sidebar-link">Free Plan</a>
+        <a href="#pro-plan"   class="ad-sidebar-link">Pro Plan</a>
+        <a href="#comparison" class="ad-sidebar-link">Feature Comparison</a>
+      </div>
+
+      <!-- Privacy & Security -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Privacy &amp; Security</div>
+        <a href="#data-storage" class="ad-sidebar-link">Data Storage</a>
+        <a href="#auth"         class="ad-sidebar-link">Authentication</a>
+      </div>
+
+      <!-- Troubleshooting -->
+      <div class="ad-sidebar-section">
+        <div class="ad-sidebar-label">Troubleshooting</div>
+        <a href="#login-issues" class="ad-sidebar-link">Login Issues</a>
+        <a href="#api-errs"   class="ad-sidebar-link">API Errors</a>
+        <a href="#support"      class="ad-sidebar-link">Contact Support</a>
+      </div>
+
+    </aside>
+    <!-- end sidebar -->
+
+
+<!-- ═══════════════════════════════
+         MAIN CONTENT
+    ════════════════════════════════ -->
+    <main class="ad-main">
+
+      <!-- Hero -->
+      <div class="ad-hero">
+        <div class="ad-hero-eyebrow">Vyoma Group / Documentation</div>
+        <h1>Arka AI <em>Docs</em></h1>
+        <p>Your complete guide to using Arka AI — from signing in for the first time to unlocking advanced features.</p>
+        <div class="ad-popular">
+          <span class="ad-popular-label">Popular:</span>
+          <a href="#quickstart">Quick Start</a>
+          <a href="#image-overview">Image Analysis</a>
+          <a href="#reasoning">Deep Reasoning</a>
+          <a href="#pro-plan">Plans &amp; Billing</a>
+        </div>
+      </div>
+
+      <!-- ─── Introduction ─── -->
+      <div class="ad-section" id="intro">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#intro">Getting Started</a><span>/</span>
+          Introduction
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Welcome to Arka AI</h1>
+        <p>Arka AI is your personal intelligent assistant — crafted to help you think clearly, learn efficiently, create confidently, and solve problems without limits. Powered by advanced AI and developed by Vyoma Group, Arka grows smarter the more you use it.</p>
+        <h2>What sets Arka apart?</h2>
+        <p>Unlike generic AI tools, Arka pays attention to how you communicate — your vocabulary, your expertise level, your preferred language — and shapes every response around you specifically.</p>
+        <h2>Key Highlights</h2>
+        <ul class="ad-list">
+          <li>Designed for everyone — from first-time users to seasoned professionals</li>
+          <li>Communicates in English, Hindi, Hinglish and more</li>
+          <li>Reads and understands images and uploaded documents</li>
+          <li>Deep reasoning mode for tackling complex, layered problems</li>
+          <li>A memory system that retains your context across sessions</li>
+          <li>Free to get started — Pro plan available for heavy users</li>
+        </ul>
+        <h2>Who should use Arka?</h2>
+        <p>Students preparing for exams, developers writing and debugging code, researchers analysing data, writers drafting content, and professionals making decisions — if thinking is part of your day, Arka is built for you.</p>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#what-is" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">What is Arka AI</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── What is Arka AI ─── -->
+      <div class="ad-section" id="what-is">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#intro">Getting Started</a><span>/</span>
+          What is Arka AI
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">5 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>What is Arka AI</h1>
+        <p>Arka AI is an adaptive intelligent assistant built by Vyoma Group. The name <strong>Arka</strong> comes from Sanskrit, meaning <strong>Sun</strong> — representing light, clarity, and the pursuit of knowledge. True to its name, Arka illuminates answers and cuts through confusion.</p>
+        <h2>Our Philosophy</h2>
+        <p>Vyoma Group was founded on a single belief: AI should serve people, not the other way around. Arka is designed so that you never have to learn how to talk to an AI — it learns how to talk to you.</p>
+        <h2>What Arka Can Do</h2>
+        <div class="ad-table-wrap">
+          <table>
+            <thead>
+              <tr><th>Capability</th><th>Available</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Answer questions across any subject</td><td class="ad-yes">✓ Yes</td></tr>
+              <tr><td>Write and review code in any language</td><td class="ad-yes">✓ Yes</td></tr>
+              <tr><td>Solve mathematical problems step by step</td><td class="ad-yes">✓ Yes</td></tr>
+              <tr><td>Analyse images and uploaded files</td><td class="ad-yes">✓ Yes</td></tr>
+              <tr><td>Deep reasoning for complex problems</td><td class="ad-yes">✓ Yes</td></tr>
+              <tr><td>Writing assistance and content editing</td><td class="ad-yes">✓ Yes</td></tr>
+              <tr><td>Career, finance and legal guidance (with disclaimers)</td><td class="ad-yes">✓ Yes</td></tr>
+              <tr><td>Remember your preferences long-term</td><td class="ad-yes">✓ Yes</td></tr>
+              <tr><td>Respond naturally in Hinglish</td><td class="ad-yes">✓ Yes</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>Current Limitations</h2>
+        <div class="ad-table-wrap">
+          <table>
+            <thead>
+              <tr><th>Limitation</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Generating images or video content</td><td class="ad-no">✗ Not supported</td></tr>
+              <tr><td>Browsing the internet in real time</td><td class="ad-no">✗ Pro roadmap</td></tr>
+              <tr><td>Making phone calls or sending emails</td><td class="ad-no">✗ Not supported</td></tr>
+              <tr><td>Accessing your device without permission</td><td class="ad-no">✗ Not supported</td></tr>
+              <tr><td>Guaranteed professional advice</td><td class="ad-no">✗ Disclaimers apply</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#intro">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Introduction</span>
+          </a>
+          <a href="#quickstart" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Quick Start Guide</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Quick Start ─── -->
+      <div class="ad-section" id="quickstart">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#intro">Getting Started</a><span>/</span>
+          Quick Start Guide
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">4 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Quick Start Guide</h1>
+        <p>Get up and running with Arka AI in under two minutes. No setup required.</p>
+        <div class="ad-steps">
+          <div class="ad-step">
+            <div class="ad-step-num">1</div>
+            <div class="ad-step-body">
+              <h3>Open Arka AI</h3>
+              <p>Head to <strong>arka.vyomagroup.online</strong> in any modern browser — no installation needed.</p>
+            </div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">2</div>
+            <div class="ad-step-body">
+              <h3>Sign in with Google</h3>
+              <p>Click <strong>Continue with Google</strong> and select your account. No password required — Google handles authentication securely on our behalf.</p>
+            </div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">3</div>
+            <div class="ad-step-body">
+              <h3>Explore the welcome screen</h3>
+              <p>After signing in you will see four feature cards: <strong>Analyse Image</strong>, <strong>Solve &amp; Reason</strong>, <strong>Code Help</strong>, and <strong>Learn &amp; Explain</strong>.</p>
+            </div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">4</div>
+            <div class="ad-step-body">
+              <h3>Start your first conversation</h3>
+              <p>Tap any feature card or type directly into the input bar at the bottom. Press <kbd>Enter</kbd> to send your message.</p>
+            </div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">5</div>
+            <div class="ad-step-body">
+              <h3>Personalise your experience</h3>
+              <p>Click your profile icon at the bottom of the sidebar to access Settings, language preferences, and your memory controls.</p>
+            </div>
+          </div>
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#what-is">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">What is Arka AI</span>
+          </a>
+          <a href="#account" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Creating Your Account</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Creating Your Account ─── -->
+      <div class="ad-section" id="account">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#intro">Getting Started</a><span>/</span>
+          Creating Your Account
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Creating Your Account</h1>
+        <p>Your Arka account is created automatically the moment you sign in with Google for the first time. There is nothing extra to fill in — you can start chatting immediately.</p>
+        <h2>What Happens on First Sign-In</h2>
+        <ul class="ad-list">
+          <li>Your account is provisioned automatically via Google Sign-In</li>
+          <li>The Free plan is activated — no credit card needed</li>
+          <li>A local user profile is created inside your browser</li>
+          <li>You can begin your first conversation right away</li>
+        </ul>
+        <h2>Personalising Your Profile</h2>
+        <ul class="ad-list">
+          <li><strong>Name &amp; nickname</strong> — choose what Arka calls you in Settings</li>
+          <li><strong>Work description</strong> — tell Arka your profession for tailored responses</li>
+          <li><strong>Personal preferences</strong> — add custom instructions such as "always reply in Hinglish"</li>
+        </ul>
+        <div class="ad-callout ad-success">
+          <span class="ad-callout-label">Privacy Note</span>
+          Everything you share with Arka — your name, preferences, and conversations — is stored only in your browser. Vyoma Group does not have access to your chat data.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#quickstart">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Quick Start Guide</span>
+          </a>
+          <a href="#interface" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Understanding the Interface</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Interface ─── -->
+      <div class="ad-section" id="interface">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#intro">Getting Started</a><span>/</span>
+          Understanding the Interface
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">5 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Understanding the Interface</h1>
+        <p>A full breakdown of every element inside Arka AI so you always know exactly where to look.</p>
+        <h2>Sidebar — Left Panel</h2>
+        <ul class="ad-list">
+          <li><strong>Arka AI logo</strong> — click to return to the welcome screen at any time</li>
+          <li><strong>New Chat button</strong> — starts a fresh conversation (<kbd>Ctrl+K</kbd>)</li>
+          <li><strong>Recent conversations</strong> — your full chat history list</li>
+          <li><strong>Starred chats</strong> — pinned conversations appear at the very top</li>
+          <li><strong>Export &amp; Clear All</strong> — manage your entire history in one place</li>
+          <li><strong>Upgrade to Pro</strong> — view Pro plan benefits and pricing</li>
+          <li><strong>Your profile</strong> — access Settings, account info, and sign out</li>
+        </ul>
+        <h2>Main Area</h2>
+        <ul class="ad-list">
+          <li><strong>Top bar</strong> — shows current chat title, image counter, and model badge</li>
+          <li><strong>Welcome screen</strong> — displayed when no conversation is active</li>
+          <li><strong>Chat area</strong> — message bubbles with full markdown rendering</li>
+          <li><strong>Input bar</strong> — where you type and send your messages</li>
+        </ul>
+        <h2>Input Bar</h2>
+        <ul class="ad-list">
+          <li><strong>Files button (+)</strong> — upload images or documents for analysis</li>
+          <li><strong>Brain icon</strong> — toggle Deep Reasoning mode on or off</li>
+          <li><strong>Text input</strong> — type your message here</li>
+          <li><strong>Send button</strong> — send your message (or press <kbd>Enter</kbd>)</li>
+        </ul>
+        <h2>Top Right Counters</h2>
+        <ul class="ad-list">
+          <li><strong>Image usage</strong> — shows how many of your daily images you have used</li>
+          <li><strong>Reasoning counter</strong> — tracks your Deep Reasoning uses today</li>
+          <li><strong>Model badge</strong> — displays the currently active AI model</li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#account">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Creating Your Account</span>
+          </a>
+          <a href="#chatting" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Chatting with Arka</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Chatting ─── -->
+      <div class="ad-section" id="chatting">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#chatting">Using Arka AI</a><span>/</span>
+          Chatting with Arka
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">4 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Chatting with Arka</h1>
+        <p>Everything you need to know about having natural, productive conversations with Arka AI.</p>
+        <h2>Sending Messages</h2>
+        <ul class="ad-list">
+          <li>Type in the input bar and press <kbd>Enter</kbd> to send</li>
+          <li>Press <kbd>Shift+Enter</kbd> to add a new line without sending</li>
+          <li>Use the send button as an alternative to the keyboard shortcut</li>
+        </ul>
+        <h2>Managing Conversations</h2>
+        <ul class="ad-list">
+          <li><strong>New chat</strong> — click New Chat or press <kbd>Ctrl+K</kbd></li>
+          <li><strong>Switch chats</strong> — click any conversation in the sidebar</li>
+          <li><strong>Response time</strong> — typically 2 to 8 seconds depending on complexity</li>
+        </ul>
+        <div class="ad-callout">
+          <span class="ad-callout-label">Pro Tips</span>
+          Be specific about what you need. Say <strong>"explain simply"</strong> for beginner-friendly answers or <strong>"go deeper"</strong> for technical depth. Use Hinglish naturally — Arka understands it perfectly.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#interface">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Understanding the Interface</span>
+          </a>
+          <a href="#history" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Chat History</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Chat History ─── -->
+      <div class="ad-section" id="history">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#chatting">Using Arka AI</a><span>/</span>
+          Chat History
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Chat History</h1>
+        <p>Your conversations are saved automatically and remain completely private inside your browser.</p>
+        <h2>How Storage Works</h2>
+        <p>All conversations are saved to your browser's <code>localStorage</code> — not on Vyoma Group's servers. This means your chat history is private by default and only accessible on the device you used.</p>
+        <h2>Chat Actions</h2>
+        <p>Open the three-dot menu next to any conversation to access these options:</p>
+        <ul class="ad-list">
+          <li><strong>Star</strong> — pin important chats to the top of your list</li>
+          <li><strong>Rename</strong> — give conversations meaningful, searchable names</li>
+          <li><strong>Add to Project</strong> — coming soon in a future update</li>
+          <li><strong>Delete</strong> — permanently remove a chat (cannot be undone)</li>
+        </ul>
+        <h2>Exporting and Clearing</h2>
+        <ul class="ad-list">
+          <li>Export individual chats as plain text files</li>
+          <li>Clear your entire history via Settings → Danger Zone</li>
+          <li>Data persists until you clear browser storage or delete your account</li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#chatting">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Chatting with Arka</span>
+          </a>
+          <a href="#shortcuts" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Keyboard Shortcuts</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Keyboard Shortcuts ─── -->
+      <div class="ad-section" id="shortcuts">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#chatting">Using Arka AI</a><span>/</span>
+          Keyboard Shortcuts
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Keyboard Shortcuts</h1>
+        <p>Speed up your workflow with these built-in keyboard shortcuts.</p>
+        <div class="ad-table-wrap">
+          <table>
+            <thead>
+              <tr><th>Shortcut</th><th>Action</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><kbd>Ctrl + K</kbd></td><td>Start a new chat</td></tr>
+              <tr><td><kbd>Ctrl + D</kbd></td><td>Toggle dark and light mode</td></tr>
+              <tr><td><kbd>Ctrl + ,</kbd></td><td>Open Settings panel</td></tr>
+              <tr><td><kbd>Enter</kbd></td><td>Send your message</td></tr>
+              <tr><td><kbd>Shift + Enter</kbd></td><td>Insert a new line without sending</td></tr>
+              <tr><td><kbd>Escape</kbd></td><td>Close any open modal or menu</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#history">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Chat History</span>
+          </a>
+          <a href="#image-overview" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Image Analysis</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Image Analysis Overview ─── -->
+      <div class="ad-section" id="image-overview">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#image-overview">Image Analysis</a><span>/</span>
+          Overview
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">4 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Image Analysis</h1>
+        <p>Arka AI can read, interpret, and reason about images using advanced vision capabilities. Free users get 5 image analyses per day — Pro users get unlimited.</p>
+        <h2>What Arka Can Analyse</h2>
+        <ul class="ad-list">
+          <li>Object and scene identification</li>
+          <li>Text extraction from photos (OCR)</li>
+          <li>Diagrams, charts, and infographics</li>
+          <li>Screenshots of code or error messages</li>
+          <li>Scanned or photographed documents</li>
+          <li>Handwritten math problems</li>
+          <li>Product identification and description</li>
+          <li>Medical images (with appropriate disclaimers)</li>
+        </ul>
+        <div class="ad-callout ad-warn">
+          <span class="ad-callout-label">Important</span>
+          Arka analyses images — it does not generate or create them. For image generation you will need a separate tool.
+        </div>
+        <h2>Daily Limits</h2>
+        <p>Free plan users can analyse up to <strong>5 images every 24 hours</strong>. The counter resets 24 hours after your first use of the day. Upgrade to Pro for unlimited image analysis.</p>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#shortcuts">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Keyboard Shortcuts</span>
+          </a>
+          <a href="#uploading" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Uploading Images</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Uploading Images ─── -->
+      <div class="ad-section" id="uploading">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#image-overview">Image Analysis</a><span>/</span>
+          Uploading Images
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Uploading Images</h1>
+        <p>There are three ways to share an image with Arka for analysis.</p>
+        <h2>Method 1 — Click to Upload</h2>
+        <div class="ad-steps">
+          <div class="ad-step">
+            <div class="ad-step-num">1</div>
+            <div class="ad-step-body"><p>Click the files button (folder icon) in the input bar</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">2</div>
+            <div class="ad-step-body"><p>Select <strong>Upload Image</strong> from the menu</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">3</div>
+            <div class="ad-step-body"><p>Choose an image from your device, add your question, and press <kbd>Enter</kbd></p></div>
+          </div>
+        </div>
+        <h2>Method 2 — Copy and Paste</h2>
+        <p>Copy any image to your clipboard, click inside Arka's input bar, and press <kbd>Ctrl+V</kbd>. The image will appear as a preview — add your question and send.</p>
+        <h2>Method 3 — Drag and Drop</h2>
+        <p>Drag an image from your device or browser directly onto Arka's input area and drop it when you see the upload indicator appear.</p>
+        <h2>Supported Formats</h2>
+        <p>JPG, JPEG, PNG, GIF, WebP, BMP — maximum file size is <strong>10 MB</strong> per image.</p>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#image-overview">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Image Analysis Overview</span>
+          </a>
+          <a href="#image-tips" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Tips for Best Results</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Image Tips ─── -->
+      <div class="ad-section" id="image-tips">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#image-overview">Image Analysis</a><span>/</span>
+          Tips for Best Results
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Tips for Best Results</h1>
+        <p>Follow these guidelines to get the most accurate and useful responses from Arka's image analysis.</p>
+        <h2>Image Quality</h2>
+        <ul class="ad-list">
+          <li>Use clear, well-lit, high-resolution images wherever possible</li>
+          <li>Make sure any text in the image is fully legible</li>
+          <li>For handwritten maths, write neatly with good contrast</li>
+          <li>For documents, flatten the page and scan rather than photograph at an angle</li>
+        </ul>
+        <h2>Example Prompts</h2>
+        <ul class="ad-list">
+          <li>"What does this error message mean and how do I fix it?"</li>
+          <li>"Extract all the text from this image"</li>
+          <li>"Walk me through this diagram step by step"</li>
+          <li>"Solve the maths problem shown in this photo"</li>
+          <li>"Summarise the key data points in this chart"</li>
+          <li>"Describe everything you can see in this image in detail"</li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#uploading">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Uploading Images</span>
+          </a>
+          <a href="#file-overview" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">File Analysis</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── File Analysis ─── -->
+      <div class="ad-section" id="file-overview">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#file-overview">File Analysis</a><span>/</span>
+          Overview
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>File Analysis</h1>
+        <p>Upload documents, spreadsheets, and code files for Arka to read, summarise, and answer questions about. Free plan: 5 files per day. Pro: unlimited.</p>
+        <h2>Types of Analysis</h2>
+        <ul class="ad-list">
+          <li>Summarisation and key point extraction</li>
+          <li>Q&amp;A based on document content</li>
+          <li>Code review, explanation, and improvement suggestions</li>
+          <li>Data analysis on CSV files</li>
+          <li>Translation and side-by-side comparison of documents</li>
+        </ul>
+        <div class="ad-callout">
+          <span class="ad-callout-label">Note on Large Files</span>
+          Files containing more than 50 KB of text will be automatically trimmed to the most relevant sections. For large documents, asking focused, specific questions will give you the best results.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#image-tips">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Tips for Best Results</span>
+          </a>
+          <a href="#file-types" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Supported File Types</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── File Types ─── -->
+      <div class="ad-section" id="file-types">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#file-overview">File Analysis</a><span>/</span>
+          Supported File Types
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Supported File Types</h1>
+        <p>Arka supports a broad range of document and code file formats for analysis.</p>
+        <h2>Documents</h2>
+        <div class="ad-table-wrap">
+          <table>
+            <thead><tr><th>Type</th><th>Extensions</th><th>Max Size</th></tr></thead>
+            <tbody>
+              <tr><td>PDF</td><td><code>.pdf</code></td><td>10 MB</td></tr>
+              <tr><td>Word Document</td><td><code>.doc, .docx</code></td><td>10 MB</td></tr>
+              <tr><td>Plain Text</td><td><code>.txt</code></td><td>10 MB</td></tr>
+              <tr><td>Markdown</td><td><code>.md</code></td><td>10 MB</td></tr>
+              <tr><td>CSV</td><td><code>.csv</code></td><td>10 MB</td></tr>
+              <tr><td>JSON</td><td><code>.json</code></td><td>10 MB</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>Code Files</h2>
+        <div class="ad-table-wrap">
+          <table>
+            <thead><tr><th>Language</th><th>Extensions</th></tr></thead>
+            <tbody>
+              <tr><td>JavaScript / TypeScript</td><td><code>.js, .jsx, .ts, .tsx</code></td></tr>
+              <tr><td>Python</td><td><code>.py</code></td></tr>
+              <tr><td>PHP</td><td><code>.php</code></td></tr>
+              <tr><td>HTML / CSS</td><td><code>.html, .css</code></td></tr>
+              <tr><td>All major languages</td><td>Supported</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>Not Yet Supported</h2>
+        <ul class="ad-list">
+          <li><code>.xlsx</code> Excel files — coming in a future update</li>
+          <li><code>.pptx</code> PowerPoint files — coming in a future update</li>
+          <li>Scanned PDFs (image-based) — limited support currently</li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#file-overview">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">File Analysis Overview</span>
+          </a>
+          <a href="#reasoning" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Deep Reasoning</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Deep Reasoning ─── -->
+      <div class="ad-section" id="reasoning">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#reasoning">Deep Reasoning</a><span>/</span>
+          What is Deep Reasoning?
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">4 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>What is Deep Reasoning?</h1>
+        <p>Deep Reasoning is a special mode that instructs Arka to slow down, think methodically, and work through complex problems step by step before giving you a final answer. Free plan: 3 uses per day. Pro: unlimited.</p>
+        <h2>Normal vs Reasoning Mode</h2>
+        <p><strong>Normal mode</strong> is fast and conversational — ideal for everyday questions and quick lookups.</p>
+        <p><strong>Reasoning mode</strong> is thorough and deliberate — built for problems that require careful analysis, multiple steps, or nuanced judgment.</p>
+        <h2>When to Use Deep Reasoning</h2>
+        <div class="ad-table-wrap">
+          <table>
+            <thead><tr><th>Good use cases</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>Complex multi-step maths problems</td><td class="ad-yes">✓ Use it</td></tr>
+              <tr><td>Challenging coding or architecture questions</td><td class="ad-yes">✓ Use it</td></tr>
+              <tr><td>Strategic planning and decision making</td><td class="ad-yes">✓ Use it</td></tr>
+              <tr><td>Scientific or technical analysis</td><td class="ad-yes">✓ Use it</td></tr>
+              <tr><td>Legal or financial reasoning</td><td class="ad-yes">✓ Use it</td></tr>
+              <tr><td>Debugging complex systems</td><td class="ad-yes">✓ Use it</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>When to Skip It (Save Your Daily Uses)</h2>
+        <div class="ad-table-wrap">
+          <table>
+            <thead><tr><th>Not worth using for</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>Simple factual questions</td><td class="ad-no">✗ Skip it</td></tr>
+              <tr><td>Casual conversation</td><td class="ad-no">✗ Skip it</td></tr>
+              <tr><td>Quick lookups or definitions</td><td class="ad-no">✗ Skip it</td></tr>
+              <tr><td>Creative writing (normal mode handles this well)</td><td class="ad-no">✗ Skip it</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#file-types">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Supported File Types</span>
+          </a>
+          <a href="#enable-reasoning" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">How to Enable</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Enable Reasoning ─── -->
+      <div class="ad-section" id="enable-reasoning">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#reasoning">Deep Reasoning</a><span>/</span>
+          How to Enable
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>How to Enable Reasoning</h1>
+        <p>Activating Deep Reasoning takes a single click.</p>
+        <h2>Turning It On</h2>
+        <div class="ad-steps">
+          <div class="ad-step">
+            <div class="ad-step-num">1</div>
+            <div class="ad-step-body"><p>Locate the brain icon 🧠 in the input bar</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">2</div>
+            <div class="ad-step-body"><p>Click it — the icon turns orange when reasoning mode is active</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">3</div>
+            <div class="ad-step-body"><p>An orange <strong>Deep Reasoning ON</strong> pill appears above the input bar</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">4</div>
+            <div class="ad-step-body"><p>Type your question and send — Arka will display a thinking indicator while reasoning</p></div>
+          </div>
+        </div>
+        <h2>Turning It Off</h2>
+        <ul class="ad-list">
+          <li>Click the orange brain icon again to deactivate</li>
+          <li>Or click the X on the Deep Reasoning ON pill above the input</li>
+          <li>Your next message will use normal mode</li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#reasoning">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">What is Deep Reasoning?</span>
+          </a>
+          <a href="#reasoning-responses" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Understanding Responses</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Reasoning Responses ─── -->
+      <div class="ad-section" id="reasoning-responses">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#reasoning">Deep Reasoning</a><span>/</span>
+          Understanding Responses
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Understanding Responses</h1>
+        <p>Deep Reasoning responses follow a structured format that shows you exactly how Arka arrived at its answer.</p>
+        <h2>Response Format</h2>
+        <ul class="ad-list">
+          <li><strong>🧠 Analysis</strong> — the full step-by-step reasoning process</li>
+          <li><strong>✅ Answer</strong> — a clear, direct final answer</li>
+          <li><strong>💡 Considerations</strong> — caveats, alternative approaches, and follow-up suggestions</li>
+        </ul>
+        <div class="ad-callout">
+          <span class="ad-callout-label">Tip</span>
+          Let the reasoning complete fully before reading. The Analysis section shows how Arka thinks, the Answer section has the result you need. Ask follow-up questions freely.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#enable-reasoning">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">How to Enable</span>
+          </a>
+          <a href="#adaptive" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Adaptive Personality</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Adaptive Personality ─── -->
+      <div class="ad-section" id="adaptive">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#adaptive">Adaptive Personality</a><span>/</span>
+          How Arka Adapts
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">5 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>How Arka Adapts to You</h1>
+        <p>Arka's adaptive personality engine reads signals from how you write and automatically calibrates every response to suit your style.</p>
+        <h2>1. Language Detection</h2>
+        <p>Arka detects whether you are writing in Hindi, English, or Hinglish and responds naturally in the same language. Write in Hinglish and Arka replies in Hinglish — no switching required.</p>
+        <h2>2. Expertise Level</h2>
+        <p><strong>Beginner signals</strong> — simple vocabulary, phrases like "what is", "explain this", "I don't get it" — prompt Arka to use plain language, analogies, and step-by-step explanations.</p>
+        <p><strong>Expert signals</strong> — technical jargon, precise terminology, and complex questions — prompt Arka to respond at a peer level with full technical depth and no over-explaining.</p>
+        <h2>3. Tone Matching</h2>
+        <ul class="ad-list">
+          <li><strong>Casual</strong> — relaxed, conversational replies with informal language</li>
+          <li><strong>Formal</strong> — structured, professional responses with clear organisation</li>
+          <li><strong>Emotional</strong> — warm, empathetic, and supportive responses</li>
+        </ul>
+        <h2>Your Adaptive Profile</h2>
+        <p>All detected preferences are stored in your browser's <code>localStorage</code>. This profile never leaves your device unless you explicitly choose to export it.</p>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#reasoning-responses">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Understanding Responses</span>
+          </a>
+          <a href="#memory" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Memory Overview</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Memory Overview ─── -->
+      <div class="ad-section" id="memory">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#memory">Memory System</a><span>/</span>
+          Memory Overview
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Memory Overview</h1>
+        <p>Arka's memory system gives it long-term context that carries across every conversation — so you never have to re-introduce yourself or repeat your preferences.</p>
+        <h2>Memory vs Chat History</h2>
+        <p>Chat history is per-conversation. Memory is global — once something is remembered, it applies to all future chats automatically. It is stored entirely in your browser and you have complete control over it.</p>
+        <h2>Memory Categories</h2>
+        <ul class="ad-list">
+          <li><strong>Instructions</strong> — rules you want Arka to always follow</li>
+          <li><strong>Identity</strong> — your name, location, and background</li>
+          <li><strong>Career</strong> — your profession and work context</li>
+          <li><strong>Projects</strong> — things you are currently working on</li>
+          <li><strong>Preferences</strong> — how you like things done</li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#adaptive">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">How Arka Adapts</span>
+          </a>
+          <a href="#enable-memory" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Enabling Memory</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Enable Memory ─── -->
+      <div class="ad-section" id="enable-memory">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#memory">Memory System</a><span>/</span>
+          Enabling Memory
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Enabling Memory</h1>
+        <p>Turn on memory to let Arka automatically remember important things about you across sessions.</p>
+        <div class="ad-steps">
+          <div class="ad-step">
+            <div class="ad-step-num">1</div>
+            <div class="ad-step-body"><p>Open Settings with <kbd>Ctrl+,</kbd> or via the profile menu</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">2</div>
+            <div class="ad-step-body"><p>Navigate to the <strong>Capabilities</strong> tab</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">3</div>
+            <div class="ad-step-body"><p>Toggle <strong>Generate memory from chat history</strong> to ON</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">4</div>
+            <div class="ad-step-body"><p>Arka will now remember things automatically as you chat</p></div>
+          </div>
+        </div>
+        <h2>What Gets Remembered Automatically</h2>
+        <ul class="ad-list">
+          <li>Your name when you introduce yourself</li>
+          <li>Projects you mention repeatedly</li>
+          <li>Preferences you express during conversations</li>
+          <li>Specific instructions you give — for example "always use Python 3"</li>
+        </ul>
+        <p>When Arka saves something new, a brief <strong>💡 Arka remembered something new</strong> notification appears on screen.</p>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#memory">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Memory Overview</span>
+          </a>
+          <a href="#import-memory" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Importing from Other AIs</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Import Memory ─── -->
+      <div class="ad-section" id="import-memory">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#memory">Memory System</a><span>/</span>
+          Importing from Other AIs
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Importing from Other AIs</h1>
+        <p>Already using ChatGPT, Claude, or Gemini? Bring your existing memory and preferences straight into Arka.</p>
+        <div class="ad-steps">
+          <div class="ad-step">
+            <div class="ad-step-num">1</div>
+            <div class="ad-step-body"><p>Open Settings → Capabilities and click <strong>Start Import →</strong></p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">2</div>
+            <div class="ad-step-body"><p>Copy the export prompt that appears</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">3</div>
+            <div class="ad-step-body"><p>Paste it into your other AI (ChatGPT, Claude, Gemini, etc.) and run it</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">4</div>
+            <div class="ad-step-body"><p>Copy the response and paste it into Arka's import box</p></div>
+          </div>
+          <div class="ad-step">
+            <div class="ad-step-num">5</div>
+            <div class="ad-step-body"><p>Click <strong>Add to Arka Memory</strong> — done</p></div>
+          </div>
+        </div>
+        <div class="ad-callout ad-success">
+          <span class="ad-callout-label">Privacy</span>
+          Imported memories are stored only in your browser. Vyoma Group never sees or accesses this data at any point.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#enable-memory">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Enabling Memory</span>
+          </a>
+          <a href="#settings" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">General Settings</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── General Settings ─── -->
+      <div class="ad-section" id="settings">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#settings">Settings &amp; Account</a><span>/</span>
+          General Settings
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>General Settings</h1>
+        <p>Customise how Arka behaves, sounds, and responds to you.</p>
+        <h2>Full Name</h2>
+        <p>Pre-filled from your Google account. This is shown on your profile card.</p>
+        <h2>What Should Arka Call You?</h2>
+        <p>Set a nickname here. If you enter "Boss", Arka will address you as Boss throughout every conversation. Leave this empty to use your first name by default.</p>
+        <h2>Work Description</h2>
+        <p>Tell Arka your profession so it can tailor responses to your context. Options include Developer, Designer, Student, Business, Healthcare, Legal, Creative, Marketing, Research, and Other.</p>
+        <h2>Personal Preferences</h2>
+        <p>A free-form text field for specific instructions that are sent with every request. Some examples:</p>
+        <ul class="ad-list">
+          <li>"Always respond in Hinglish"</li>
+          <li>"Keep answers concise and use bullet points"</li>
+          <li>"I prefer Python over any other language"</li>
+          <li>"Use simple language — I am a complete beginner"</li>
+          <li>"Always add inline comments to code you write"</li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#import-memory">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Importing from Other AIs</span>
+          </a>
+          <a href="#account-overview" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Account Overview</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Account Overview ─── -->
+      <div class="ad-section" id="account-overview">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#settings">Settings &amp; Account</a><span>/</span>
+          Account Overview
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Account Overview</h1>
+        <p>A complete snapshot of your Arka AI account in one place.</p>
+        <h2>Profile Card</h2>
+        <ul class="ad-list">
+          <li>Your Google profile photo</li>
+          <li>Display name and email address</li>
+          <li>Plan badge — FREE or PRO</li>
+          <li>Member since date</li>
+        </ul>
+        <h2>Account Info</h2>
+        <ul class="ad-list">
+          <li><strong>User ID</strong> — your unique Firebase UID</li>
+          <li><strong>Email</strong> — your linked Google email</li>
+          <li><strong>Plan</strong> — Free or Pro</li>
+          <li><strong>Joined</strong> — account creation date</li>
+        </ul>
+        <h2>Current Session</h2>
+        <ul class="ad-list">
+          <li><strong>Device</strong> — detected from your browser's user-agent string</li>
+          <li><strong>Browser</strong> — Chrome, Firefox, Safari, Edge, etc.</li>
+          <li><strong>Location</strong> — approximate city and country via ipapi.co</li>
+          <li><strong>Login Time</strong> — when your current session began</li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#settings">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">General Settings</span>
+          </a>
+          <a href="#usage-stats" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Usage Statistics</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Usage Stats ─── -->
+      <div class="ad-section" id="usage-stats">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#settings">Settings &amp; Account</a><span>/</span>
+          Usage Statistics
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Usage Statistics</h1>
+        <p>Track your daily usage and monitor how close you are to your plan limits.</p>
+        <div class="ad-table-wrap">
+          <table>
+            <thead>
+              <tr><th>Feature</th><th>Free Limit</th><th>Pro Limit</th><th>Resets</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Image Analysis</td><td>5 / day</td><td>Unlimited</td><td>24h from first use</td></tr>
+              <tr><td>Deep Reasoning</td><td>3 / day</td><td>Unlimited</td><td>24h from first use</td></tr>
+              <tr><td>File Analysis</td><td>5 / day</td><td>Unlimited</td><td>24h from first use</td></tr>
+              <tr><td>Chat Messages</td><td>Unlimited</td><td>Unlimited</td><td>Never resets</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Pro users will see an ∞ symbol next to all daily-limited features.</p>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#account-overview">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Account Overview</span>
+          </a>
+          <a href="#danger" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Danger Zone</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Danger Zone ─── -->
+      <div class="ad-section" id="danger">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#settings">Settings &amp; Account</a><span>/</span>
+          Danger Zone
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Danger Zone</h1>
+        <p>These actions are permanent and cannot be reversed. Proceed with extreme caution.</p>
+        <h2>Clear All Chat History</h2>
+        <p>Permanently deletes every conversation you have had with Arka. You must type <strong>DELETE</strong> in the confirmation field to proceed. This action cannot be undone.</p>
+        <h2>Delete Account</h2>
+        <p>Removes your account and wipes all associated local data. You must type your email address to confirm. This will permanently:</p>
+        <ul class="ad-list">
+          <li>Sign you out of Firebase authentication</li>
+          <li>Clear all data stored in your browser's localStorage</li>
+          <li>Delete your full chat history</li>
+          <li>Delete your profile, settings, and memory entries</li>
+        </ul>
+        <div class="ad-callout ad-warn">
+          <span class="ad-callout-label">Warning</span>
+          Account deletion is completely irreversible. Export any important conversations before you proceed.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#usage-stats">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Usage Statistics</span>
+          </a>
+          <a href="#free-plan" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Free Plan</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Free Plan ─── -->
+      <div class="ad-section" id="free-plan">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#free-plan">Plans &amp; Billing</a><span>/</span>
+          Free Plan
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Free Plan</h1>
+        <p>The Free plan is genuinely free — no credit card, no trial period, no expiry date. Sign in and start using Arka immediately.</p>
+        <h2>Everything Included in Free</h2>
+        <ul class="ad-list">
+          <li>Unlimited chat messages</li>
+          <li>5 image analyses per day</li>
+          <li>5 file analyses per day</li>
+          <li>3 deep reasoning uses per day</li>
+          <li>Full adaptive personality engine</li>
+          <li>Long-term memory system</li>
+          <li>Unlimited chat history storage</li>
+          <li>All settings and customisation options</li>
+          <li>Google Sign-In authentication</li>
+          <li>Dark and light mode</li>
+          <li>All keyboard shortcuts</li>
+          <li>Language selector</li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#danger">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Danger Zone</span>
+          </a>
+          <a href="#pro-plan" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Pro Plan</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Pro Plan ─── -->
+      <div class="ad-section" id="pro-plan">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#free-plan">Plans &amp; Billing</a><span>/</span>
+          Pro Plan
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Pro Plan</h1>
+        <p>Everything in Free, plus unlimited access to all features and early entry to upcoming Pro-exclusive capabilities.</p>
+        <div class="ad-plan-grid">
+          <div class="ad-plan-card">
+            <div class="ad-plan-name">Free</div>
+            <div class="ad-plan-price">₹0 <span>/ forever</span></div>
+            <ul class="ad-list">
+              <li>5 images per day</li>
+              <li>5 files per day</li>
+              <li>3 reasoning uses per day</li>
+              <li>Standard AI model</li>
+              <li>10 MB file limit</li>
+            </ul>
+          </div>
+          <div class="ad-plan-card ad-pro">
+            <div class="ad-plan-name">Pro</div>
+            <div class="ad-plan-price">₹299 <span>/ month</span></div>
+            <ul class="ad-list">
+              <li>Unlimited images</li>
+              <li>Unlimited files</li>
+              <li>Unlimited reasoning</li>
+              <li>All AI models</li>
+              <li>50 MB file limit</li>
+              <li>Priority response speed</li>
+              <li>Early access to new features</li>
+              <li>Founding member pricing</li>
+            </ul>
+          </div>
+        </div>
+        <h2>Coming Soon for Pro</h2>
+        <ul class="ad-list">
+          <li>Mindmap generation from conversations</li>
+          <li>AI Agent Roles — Legal Advisor, Financial Advisor, Health Counsellor, Career Coach</li>
+          <li>Voice input and voice output</li>
+          <li>Real-time web search integration</li>
+        </ul>
+        <div class="ad-callout">
+          <span class="ad-callout-label">Coming Soon</span>
+          Pro plan payments are not yet live. Join the waitlist in Settings → Billing to be notified first and receive founding member pricing when it launches.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#free-plan">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Free Plan</span>
+          </a>
+          <a href="#comparison" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Feature Comparison</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Feature Comparison ─── -->
+      <div class="ad-section" id="comparison">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#free-plan">Plans &amp; Billing</a><span>/</span>
+          Feature Comparison
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Feature Comparison</h1>
+        <p>A full side-by-side breakdown of what each plan includes.</p>
+        <div class="ad-table-wrap">
+          <table>
+            <thead>
+              <tr><th>Feature</th><th>Free</th><th>Pro</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Chat messages</td><td>Unlimited</td><td>Unlimited</td></tr>
+              <tr><td>Image analysis</td><td>5 / day</td><td class="ad-yes">Unlimited</td></tr>
+              <tr><td>File analysis</td><td>5 / day</td><td class="ad-yes">Unlimited</td></tr>
+              <tr><td>Deep reasoning</td><td>3 / day</td><td class="ad-yes">Unlimited</td></tr>
+              <tr><td>AI models</td><td>Standard</td><td class="ad-yes">All models</td></tr>
+              <tr><td>Max file size</td><td>10 MB</td><td class="ad-yes">50 MB</td></tr>
+              <tr><td>Mindmap generation</td><td class="ad-no">✗</td><td>Coming Soon</td></tr>
+              <tr><td>Agent roles</td><td class="ad-no">✗</td><td>Coming Soon</td></tr>
+              <tr><td>Voice I/O</td><td class="ad-no">✗</td><td>Coming Soon</td></tr>
+              <tr><td>Web search</td><td class="ad-no">✗</td><td>Coming Soon</td></tr>
+              <tr><td>Priority speed</td><td class="ad-no">✗</td><td class="ad-yes">✓</td></tr>
+              <tr><td>Early access</td><td class="ad-no">✗</td><td class="ad-yes">✓</td></tr>
+              <tr><td>Price</td><td><strong>Free</strong></td><td><strong>₹299 / mo</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#pro-plan">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Pro Plan</span>
+          </a>
+          <a href="#data-storage" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Data Storage</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Data Storage ─── -->
+      <div class="ad-section" id="data-storage">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#data-storage">Privacy &amp; Security</a><span>/</span>
+          Data Storage
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">4 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Data Storage</h1>
+        <p>A transparent breakdown of where your data lives, how it is protected, and what Vyoma Group can and cannot see.</p>
+        <h2>Browser localStorage — Your Device Only</h2>
+        <div class="ad-table-wrap">
+          <table>
+            <thead><tr><th>Key</th><th>What It Stores</th></tr></thead>
+            <tbody>
+              <tr><td><code>arka_user</code></td><td>Name, email, plan, join date</td></tr>
+              <tr><td><code>arka_chats_{uid}</code></td><td>All your conversations</td></tr>
+              <tr><td><code>arka_profile_{uid}</code></td><td>Adaptive personality profile</td></tr>
+              <tr><td><code>arka_memory_{uid}</code></td><td>Your memory entries</td></tr>
+              <tr><td><code>arka_image_usage_{uid}</code></td><td>Daily image analysis count</td></tr>
+              <tr><td><code>arka_file_usage_{uid}</code></td><td>Daily file analysis count</td></tr>
+              <tr><td><code>arka_reasoning_usage_{uid}</code></td><td>Daily reasoning count</td></tr>
+              <tr><td><code>arka_settings_{uid}</code></td><td>Your preferences and settings</td></tr>
+              <tr><td><code>arka-theme</code></td><td>Dark or light mode preference</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>Firebase — Vyoma Group Servers</h2>
+        <ul class="ad-list">
+          <li>Your Google account UID only</li>
+          <li>Authentication tokens</li>
+          <li>Sign-in timestamps</li>
+        </ul>
+        <h2>What We Never Store</h2>
+        <ul class="ad-list">
+          <li>Your conversations or message content</li>
+          <li>Your uploaded files or images</li>
+          <li>Your memory entries or preferences</li>
+          <li>Your prompts or any input you type</li>
+        </ul>
+        <div class="ad-callout ad-success">
+          <span class="ad-callout-label">Our Promise</span>
+          Your conversations are completely private. Even Vyoma Group cannot read them.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#comparison">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Feature Comparison</span>
+          </a>
+          <a href="#auth" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Authentication</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Authentication ─── -->
+      <div class="ad-section" id="auth">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#data-storage">Privacy &amp; Security</a><span>/</span>
+          Authentication
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">2 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Authentication</h1>
+        <p>Arka uses Firebase Authentication — Google's trusted sign-in platform — exclusively for Google Sign-In. We do not store passwords.</p>
+        <h2>What Firebase Sees</h2>
+        <ul class="ad-list">
+          <li>That you signed in</li>
+          <li>Your Google account email and address</1i>
+          <li>Your unique Google UID</li>
+          <li>Sign-in timestamps and session tokens</li>
+        </ul>
+        <h2>What Firebase Does Not See</h2>
+        <ul class="ad-list">
+          <li>Your messages, prompts, or conversations</li>
+          <li>Your uploaded files or images</li>
+          <li>Your memory entries, settings, or preferences</li>
+        </ul>
+        <h2>Session Management</h2>
+        <p>Your session token lives in your browser. Signing out clears it instantly. You can also revoke Arka's Google access at any time via <strong>myaccount.google.com → Security → Third-party apps</strong>.</p>
+        <div class="ad-callout ad-success">
+          <span class="ad-callout-label">Security Note</span>
+          Arka requests only the minimum permissions from Google — your basic profile and email. We never request access to Gmail, Drive, Calendar, or any other Google service.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#data-storage">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Data Storage</span>
+          </a>
+          <a href="#privacy" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Privacy Policy</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Privacy Policy ─── -->
+      <div class="ad-section" id="privacy">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#data-storage">Privacy &amp; Security</a><span>/</span>
+          Privacy Policy
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">4 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Privacy Policy</h1>
+        <p>Vyoma Group built Arka with privacy as a foundation, not a feature. Here is a plain-language breakdown of exactly what we collect, what we do not, and why.</p>
+        <h2>What We Collect</h2>
+        <ul class="ad-list">
+          <li><strong>Authentication data</strong> — your Google email and UID, handled by Firebase</li>
+          <li><strong>Anonymous usage analytics</strong> — aggregated feature usage with no personal identifiers attached</li>
+          <li><strong>Error logs</strong> — anonymised crash reports used solely to fix bugs</li>
+        </ul>
+        <h2>What We Never Collect</h2>
+        <ul class="ad-list">
+          <li>Your conversation history or message content</li>
+          <li>Your uploaded files, images, or documents</li>
+          <li>Your memory entries, custom instructions, or preferences</li>
+          <li>Any personally identifiable information beyond your Google email</li>
+        </ul>
+        <h2>Third-Party Services</h2>
+        <ul class="ad-list">
+          <li><strong>Google Firebase</strong> — authentication and session management</li>
+          <li><strong>ipapi.co</strong> — approximate location for session display only; never stored</li>
+          <li><strong>AI model provider</strong> — your prompts are processed and not retained after the response is returned</li>
+        </ul>
+        <h2>Your Rights</h2>
+        <p>You can access, update, or permanently delete your data at any time from Settings → Danger Zone. For privacy requests contact <strong>privacy@vyomagroup.online</strong>.</p>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#auth">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Authentication</span>
+          </a>
+          <a href="#languages" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Language Support</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Language Support ─── -->
+      <div class="ad-section" id="languages">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#languages">Language &amp; Accessibility</a><span>/</span>
+          Language Support
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">3 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Language Support</h1>
+        <p>Arka is built for India first — with genuine, native-level support for the way people in India actually type and speak.</p>
+        <h2>Supported Languages</h2>
+        <div class="ad-table-wrap">
+          <table>
+            <thead><tr><th>Language</th><th>Support Level</th></tr></thead>
+            <tbody>
+              <tr><td>English</td><td class="ad-yes">✓ Full support</td></tr>
+              <tr><td>Hindi (Devanagari script)</td><td class="ad-yes">✓ Full support</td></tr>
+              <tr><td>Hinglish (Hindi + English mix)</td><td class="ad-yes">✓ Native support</td></tr>
+              <tr><td>Hindi in Roman script</td><td class="ad-yes">✓ Understood naturally</td></tr>
+              <tr><td>Other Indian regional languages</td><td>Partial — improving continuously</td></tr>
+              <tr><td>Major global languages</td><td>Supported via underlying model</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>Automatic Detection</h2>
+        <p>Arka detects your language from each message automatically — no setting required. Switch languages mid-conversation and Arka follows without missing a beat.</p>
+        <h2>Language Preference Setting</h2>
+        <p>You can also pin a preferred language in <strong>Settings → General</strong>. When set, Arka defaults to that language even if your message is ambiguous.</p>
+        <div class="ad-callout">
+          <span class="ad-callout-label">Hinglish Note</span>
+          Hinglish is a first-class language in Arka — not a fallback. Type exactly how you talk and Arka will match you naturally.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#privacy">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Privacy Policy</span>
+          </a>
+          <a href="#dark-mode" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Dark Mode</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Dark Mode ─── -->
+      <div class="ad-section" id="dark-mode">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#languages">Language &amp; Accessibility</a><span>/</span>
+          Dark Mode
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">1 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Dark Mode</h1>
+        <p>Arka includes both a dark and a light theme. Switch between them at any point — your choice is remembered automatically across sessions.</p>
+        <h2>How to Toggle</h2>
+        <ul class="ad-list">
+          <li>Press <kbd>Ctrl + D</kbd> from anywhere in the app</li>
+          <li>Or click the theme toggle button in the sidebar footer</li>
+        </ul>
+        <h2>How It Is Saved</h2>
+        <p>Your theme preference is stored under the browser key <code>arka-theme</code> and persists across sessions on the same device. Switching to a new device requires setting the preference once on that device.</p>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#languages">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Language Support</span>
+          </a>
+          <a href="#troubleshooting" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">Troubleshooting</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── Troubleshooting ─── -->
+      <div class="ad-section" id="troubleshooting">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#troubleshooting">Help &amp; Support</a><span>/</span>
+          Troubleshooting
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">5 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Troubleshooting</h1>
+        <p>Most issues with Arka resolve in under a minute. Work through the relevant section below before reaching out to support.</p>
+        <h2>Arka Is Not Responding</h2>
+        <ul class="ad-list">
+          <li>Confirm your internet connection is active — Arka requires one for every request</li>
+          <li>Refresh the page and resend your message</li>
+          <li>If the problem persists, wait a few minutes and try again — the AI service may be briefly at capacity</li>
+        </ul>
+        <h2>Sign-In Is Not Working</h2>
+        <ul class="ad-list">
+          <li>Allow pop-ups for arka.vyomagroup.online — Google Sign-In opens a pop-up window</li>
+          <li>Try a different browser or temporarily disable extensions</li>
+          <li>Clear your browser cookies and cache, then try again</li>
+          <li>Confirm your Google account is active and not restricted</li>
+        </ul>
+        <h2>Image Upload Is Failing</h2>
+        <ul class="ad-list">
+          <li>Check the file is under <strong>10 MB</strong></li>
+          <li>Confirm the format is JPG, PNG, GIF, WebP, or BMP</li>
+          <li>Verify you have not hit your daily image limit (5 per day on Free)</li>
+          <li>Try a different upload method — click the folder icon, paste with <kbd>Ctrl+V</kbd>, or drag and drop</li>
+        </ul>
+        <h2>Chat History Has Disappeared</h2>
+        <ul class="ad-list">
+          <li>History is stored in your browser's localStorage — clearing browser data erases it permanently</li>
+          <li>Make sure you are on the same browser and device where the chats were created</li>
+          <li>Confirm you are signed in with the same Google account</li>
+        </ul>
+        <h2>Responses Feel Slow</h2>
+        <ul class="ad-list">
+          <li>Deep Reasoning mode takes longer by design — this is expected behaviour</li>
+          <li>Standard responses typically arrive within 2 to 8 seconds</li>
+          <li>Pro users receive priority processing speed</li>
+        </ul>
+        <div class="ad-callout">
+          <span class="ad-callout-label">Still stuck?</span>
+          Email the Vyoma Group support team at <strong>support@vyomagroup.online</strong>. Include your browser name and version, a brief description of the issue, and the approximate time it occurred.
+        </div>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#dark-mode">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Dark Mode</span>
+          </a>
+          <a href="#faq" class="ad-next">
+            <span class="ad-nav-label">Next →</span>
+            <span class="ad-nav-title">FAQ</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ad-divider"></div>
+
+      <!-- ─── FAQ ─── -->
+      <div class="ad-section" id="faq">
+        <div class="ad-breadcrumb">
+          <a href="/docs/">Docs</a><span>/</span>
+          <a href="#troubleshooting">Help &amp; Support</a><span>/</span>
+          FAQ
+        </div>
+        <div class="ad-meta">
+          <span class="ad-tag">5 min read</span>
+          <span>Last updated April 10, 2026</span>
+        </div>
+        <h1>Frequently Asked Questions</h1>
+        <p>Quick answers to the questions we hear most often.</p>
+        <h2>Is Arka actually free?</h2>
+        <p>Yes — genuinely. No credit card, no trial period, no expiry. The Free plan gives you unlimited chat messages plus daily allowances for image analysis, file analysis, and deep reasoning. Pro is optional for users who need unrestricted access to everything.</p>
+        <h2>Can Arka see my conversations?</h2>
+        <p>No. All conversations are stored in your browser's localStorage only. Vyoma Group's servers never receive or retain your message content. The only server-side data is your Firebase authentication token.</p>
+        <h2>Does Arka work on mobile?</h2>
+        <p>Yes. Arka is fully responsive and works in any modern mobile browser. Visit <strong>arka.vyomagroup.online</strong> on your phone — no app download needed.</p>
+        <h2>Why does Arka sometimes get things wrong?</h2>
+        <p>Like all AI systems, Arka can make mistakes on highly specialised or very recent topics. Always verify important information — especially medical, legal, or financial decisions — with qualified professionals or authoritative sources.</p>
+        <h2>Can I use Arka offline?</h2>
+        <p>No. An active internet connection is required to process every message. Your saved history and settings remain viewable offline, but new messages cannot be sent without a connection.</p>
+        <h2>What AI model powers Arka?</h2>
+        <p>The active model is shown in the model badge at the top right of the interface. Free users access the standard model. Pro users will have access to all available models once billing launches.</p>
+        <h2>Will my chats carry over if I switch devices?</h2>
+        <p>Not automatically. History is tied to the browser and device it was created on. You can export individual chats as text files and transfer them manually.</p>
+        <h2>When will Pro payments go live?</h2>
+        <p>Pro billing is not yet active. Join the waitlist at <strong>Settings → Billing</strong> to be notified first and receive founding member pricing at launch.</p>
+        <h2>How do I contact Vyoma Group?</h2>
+        <ul class="ad-list">
+          <li>General enquiries — <strong>hello@vyomagroup.online</strong></li>
+          <li>Privacy requests — <strong>privacy@vyomagroup.online</strong></li>
+          <li>Technical support — <strong>support@vyomagroup.online</strong></li>
+        </ul>
+        <div class="ad-helpful">
+          <span>Was this helpful?</span>
+          <button>👍</button>
+          <button>👎</button>
+        </div>
+        <div class="ad-docnav">
+          <a href="#troubleshooting">
+            <span class="ad-nav-label">← Previous</span>
+            <span class="ad-nav-title">Troubleshooting</span>
+          </a>
+        </div>
+      </div>
+
+    </main>
